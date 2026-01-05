@@ -1,0 +1,20 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #f1f3f6;
+}
+
+.box {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+}
